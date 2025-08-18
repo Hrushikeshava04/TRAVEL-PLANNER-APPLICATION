@@ -1,0 +1,14 @@
+{
+  "US": {
+    "alerts": [
+      "Be cautious in certain neighborhoods after dark.",
+      "Follow hurricane warnings during season (June-November)."
+    ]
+  },
+  "IN": {
+    "alerts": [
+      "Avoid travel in Kashmir region due to security issues.",
+      "Be aware of scams targeting tourists in major cities."
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.login-modal-content {
+  width: 90%;
+  max-width: 900px;
+  height: 600px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.login-modal-image {
+  width: 100%;
+  background-image: url('https://images.unsplash.com/photo-1527605158555-853f200063e9?q=80&w=1571');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.login-form-section {
+  width: 50%;
+  overflow-y: auto;
+  position: relative;
+}
+
+.btn-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+/* Ensure text inside the login form is visible */
+.login-form-section {
+  background-color: #ffffff;
+  color: #212529; /* Bootstrap default dark text */
+}
+
+.login-form-section .form-label,
+.login-form-section input,
+.login-form-section .btn,
+.login-form-section p,
+.login-form-section h2 {
+  color: #212529 !important;
+}

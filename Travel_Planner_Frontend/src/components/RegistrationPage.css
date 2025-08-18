@@ -1,0 +1,54 @@
+.register-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.register-modal {
+  width: 90%;
+  max-width: 1000px;
+  height: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  background-color: white;
+}
+
+.bg-image {
+  background-image: url('https://images.unsplash.com/photo-1524842495237-6abc737eae1f?q=80&w=1492');
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+
+.overlay-text {
+  background-color: rgba(0, 0, 0, 0.4);
+  width: 100%;
+}
+.register-form-section {
+  background-color: white;
+  color: black;
+  padding: 2rem;
+}
+
+/* Make sure all text and inputs are clearly visible */
+.register-form-section h2,
+.register-form-section label,
+.register-form-section input,
+.register-form-section p,
+.register-form-section a {
+  color: #000 !important;
+}
+
+.register-form-section input.form-control {
+  background-color: white !important;
+  color: black !important;
+  border: 1px solid #ccc;
+}

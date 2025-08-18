@@ -1,0 +1,86 @@
+/* General container styling */
+.container {
+  min-height: 100vh;
+  padding: 32px;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+}
+
+/* Header style */
+h2 {
+  font-weight: 600;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Table adjustments */
+.table {
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: left;
+  padding: 14px;
+}
+
+.table thead th {
+  background-color: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+/* Action buttons styling */
+.table td .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-warning:hover {
+  background-color: #facc15;
+  color: #000;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn-outline-info:hover {
+  background-color: #0ea5e9;
+  color: white;
+}
+
+/* Spinner alignment inside button */
+.btn .spinner-border {
+  margin-right: 8px;
+}
+
+/* Alert spacing */
+.alert {
+  margin-top: 1rem;
+}
+
+/* Modal title icon spacing */
+.modal-title i {
+  margin-right: 0.5rem;
+}
+
+/* Responsive spacing in modals */
+.modal-body .form-group {
+  margin-bottom: 1rem;
+}
+
+.modal-footer .btn {
+  min-width: 100px;
+}

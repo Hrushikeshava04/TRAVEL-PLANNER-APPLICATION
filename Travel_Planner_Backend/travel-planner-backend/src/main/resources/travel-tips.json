@@ -1,0 +1,36 @@
+{
+  "US": {
+    "culturalDos": [
+      "Always tip service staff 15-20%.",
+      "Stand in line patiently; don't cut.",
+      "Use polite greetings."
+    ],
+    "culturalDonts": [
+      "Don’t discuss politics openly.",
+      "Avoid using your phone at the dinner table.",
+      "Don’t smoke indoors in public places."
+    ],
+    "localLaws": [
+      "Legal drinking age is 21.",
+      "Marijuana laws vary by state; check local rules.",
+      "Seatbelts are mandatory."
+    ]
+  },
+  "IN": {
+    "culturalDos": [
+      "Remove shoes before entering homes.",
+      "Use your right hand for giving and receiving.",
+      "Respect elders by touching their feet."
+    ],
+    "culturalDonts": [
+      "Don’t point feet at people or religious objects.",
+      "Avoid public displays of affection.",
+      "Don’t eat beef in some regions."
+    ],
+    "localLaws": [
+      "Smoking in public places is banned.",
+      "Drinking age varies by state.",
+      "Traffic drives on the left."
+    ]
+  }
+}
